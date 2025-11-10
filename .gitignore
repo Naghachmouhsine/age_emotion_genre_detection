@@ -1,0 +1,71 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints
+
+# Logs and databases
+*.log
+logs/
+*.sqlite3
+
+# Test / coverage
+.pytest_cache/
+.cache/
+htmlcov/
+.coverage
+
+# MyPy
+.mypy_cache/
+
+# TensorFlow / Keras
+checkpoint
+saved_model.pb
+saved_model.pbtxt
+variables/
+
+# Model files (often large) — ignore by default; if you intentionally track them, remove these lines
+models/*.keras
+models/*.h5
+models/*.pt
+models/*.pth
+models/*.ckpt
+models/*.tflite
+
+# Streamlit
+.streamlit/
